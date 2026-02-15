@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="PhantomLayer — a cinematic hacker-themed experience." />
+  <title>PhantomLayer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="page page--landing has-nav">
+  <div class="overlay overlay--noise" aria-hidden="true"></div>
+  <div class="overlay overlay--scanlines" aria-hidden="true"></div>
+
+  <header class="nav" role="banner">
+    <div class="nav__inner">
+      <a class="nav__brand glitch" data-text="PhantomLayer" href="index.html" aria-label="PhantomLayer Home">PhantomLayer</a>
+
+      <button class="nav__toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a class="nav__link" href="index.html">HOME</a>
+        <a class="nav__link" href="blog.html#manifesto">MANIFESTO</a>
+        <a class="nav__link" href="blog.html#archive">ARCHIVE</a>
+        <a class="nav__link" href="#links">LINKS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="landing" role="main">
+    <div class="landing__center">
+      <h1 class="logo glitch" data-text="PhantomLayer" aria-label="PhantomLayer">PhantomLayer</h1>
+
+      <div class="terminal terminal--hero" role="status" aria-live="polite" aria-label="Terminal animation">
+        <pre class="terminal__output" id="terminalOutput"></pre>
+        <span class="terminal__cursor" aria-hidden="true">█</span>
+      </div>
+
+      <a class="btn btn--primary btn--neon" href="blog.html#manifesto">ENTER THE LAYER</a>
+      <p class="hint">Minimal navigation. Maximum immersion.</p>
+
+      <section class="links" id="links" aria-label="Founder links">
+        <h2 class="links__title">IDENTITY / LINKS</h2>
+        <p class="links__sub">Verified endpoints. Public footprint. Controlled signal.</p>
+
+        <div class="links__grid" role="list">
+          <a class="linkcard" role="listitem" href="https://github.com/ghaithrb" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile in a new tab">
+            <span class="linkcard__icon" aria-hidden="true">GH</span>
+            <span class="linkcard__text">
+              <span class="linkcard__label">GitHub</span>
+              <span class="linkcard__meta">Repositories · Code · Projects</span>
+            </span>
+            <span class="linkcard__arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="linkcard" role="listitem" href="https://www.linkedin.com/in/riabi-ghaith-2a1b09316" target="_blank" rel="noopener noreferrer" aria-label="Open LinkedIn profile in a new tab">
+            <span class="linkcard__icon" aria-hidden="true">IN</span>
+            <span class="linkcard__text">
+              <span class="linkcard__label">LinkedIn</span>
+              <span class="linkcard__meta">Network · Experience · Updates</span>
+            </span>
+            <span class="linkcard__arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="linkcard" role="listitem" href="https://ghaith-riabi-cyber.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Open personal website in a new tab">
+            <span class="linkcard__icon" aria-hidden="true">WWW</span>
+            <span class="linkcard__text">
+              <span class="linkcard__label">Website</span>
+              <span class="linkcard__meta">Portfolio · Cyber notes · Work</span>
+            </span>
+            <span class="linkcard__arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

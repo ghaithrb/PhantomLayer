@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="PhantomLayer — Manifesto and Archive." />
+  <title>PhantomLayer — Manifesto & Archive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="page page--blog has-nav">
+  <div class="overlay overlay--noise" aria-hidden="true"></div>
+  <div class="overlay overlay--scanlines" aria-hidden="true"></div>
+
+  <header class="nav" role="banner">
+    <div class="nav__inner">
+      <a class="nav__brand glitch" data-text="PhantomLayer" href="index.html" aria-label="PhantomLayer Home">PhantomLayer</a>
+
+      <button class="nav__toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a class="nav__link" href="index.html">HOME</a>
+        <a class="nav__link" href="#manifesto">MANIFESTO</a>
+        <a class="nav__link" href="#archive">ARCHIVE</a>
+        <a class="nav__link" href="index.html#links">LINKS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main role="main">
+    <section class="section section--manifesto" id="manifesto" aria-label="Manifesto">
+      <div class="container container--narrow">
+        <header class="section__header">
+          <h1 class="heading glitch" data-text="MANIFESTO">MANIFESTO</h1>
+          <p class="subheading">Layered signal. Minimal footprint. Maximum clarity.</p>
+        </header>
+
+        <div class="terminal terminal--manifesto" aria-live="polite">
+          <pre class="terminal__output terminal__output--manifesto" id="manifestoOutput"></pre>
+          <span class="terminal__cursor terminal__cursor--dim" aria-hidden="true">█</span>
+        </div>
+
+        <a class="btn btn--ghost btn--neon" href="#archive">VIEW ARCHIVE ↓</a>
+      </div>
+    </section>
+
+    <section class="section section--archive" id="archive" aria-label="Archive">
+      <div class="container">
+        <header class="section__header section__header--row">
+          <div>
+            <h2 class="heading glitch" data-text="ARCHIVE">ARCHIVE</h2>
+            <p class="subheading">Tools · Vulnerabilities · Field notes</p>
+          </div>
+          <div class="badge" aria-label="Minimal navigation">Layer 7</div>
+        </header>
+
+        <div class="grid" id="postGrid">
+          <article class="card" data-type="vulnerability" data-tag="LATEST VULNERABILITY">
+            <div class="card__top">
+              <span class="tag tag--alert">LATEST VULNERABILITY</span>
+              <span class="pulse" aria-hidden="true"></span>
+            </div>
+            <h3 class="card__title">ShadowHeader: Misconfigured Security Headers in Production</h3>
+            <div class="meta">
+              <span class="meta__item">Author: PhantomLayer</span>
+              <span class="meta__dot" aria-hidden="true">•</span>
+              <span class="meta__item">Layer: 7</span>
+              <span class="meta__dot" aria-hidden="true">•</span>
+              <time class="meta__item" datetime="2026-02-06">2026-02-06</time>
+            </div>
+            <p class="card__desc">A cinematic breakdown of how missing or permissive headers can quietly expand attack surface — and how to validate posture without noise.</p>
+            <a class="card__link" href="#" data-google="true" aria-label="Open sources for ShadowHeader">Read More →</a>
+          </article>
+
+          <article class="card" data-type="vulnerability" data-tag="LATEST VULNERABILITY">
+            <div class="card__top">
+              <span class="tag tag--alert">LATEST VULNERABILITY</span>
+              <span class="pulse" aria-hidden="true"></span>
+            </div>
+            <h3 class="card__title">PhantomCache: Stale Session Persistence in Edge Layers</h3>
+            <div class="meta">
+              <span class="meta__item">Author: PhantomLayer</span>
+              <span class="meta__dot" aria-hidden="true">•</span>
+              <span class="meta__item">Layer: 7</span>
+              <span class="meta__dot" aria-hidden="true">•</span>
+              <time class="meta__item" datetime="2026-01-19">2026-01-19</time>
+            </div>
+            <p class="card__desc">How caching and session boundaries can desync across edge/CDN layers — symptoms, detection signals, and hardening checkpoints.</p>
+            <a class="card__link" href="#" data-google="true" aria-label="Open sources for PhantomCache">Read More →</a>
+          </article>
+
+          <article class="card" data-type="tool" data-tag="TOOL ANALYSIS">
+            <div class="card__top">
+              <span class="tag tag--tool">TOOL ANALYSIS</span>
+            </div>
+            <h3 class="card__title">LayerScope: Recon Workflows Without Footprints</h3>
+            <div class="meta">
+              <span class="meta__item">Author: PhantomLayer</span>
+              <span class="meta__dot" aria-hidden="true">•</span>
+              <span class="meta__item">Layer: 7</span>
+              <span class="meta__dot" aria-hidden="true">•</span>
+              <time class="meta__item" datetime="2025-12-22">2025-12-22</time>
+            </div>
+            <p class="card__desc">A clean review of workflow design: visibility controls, logging hygiene, and operational pacing — built for professional assessment environments.</p>
+            <a class="card__link" href="#" data-google="true" aria-label="Open sources for LayerScope">Read More →</a>
+          </article>
+        </div>
+
+        <footer class="footer">
+          <p class="footer__line">PhantomLayer · Minimal surface · Maximum signal</p>
+          <p class="footer__muted">Built for clarity. Designed for the dark.</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
