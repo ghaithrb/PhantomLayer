@@ -14,10 +14,6 @@ PhantomLayer is an interactive, terminal-inspired website dedicated to **ethical
 
 The site is built around a single idea: a dark, immersive "layer" you enter rather than a page you scroll. A boot-style intro leads into the main content, with deliberately minimal navigation.
 
-## live demo
-
-- **Website:** [phantom-layer.vercel.app](https://phantom-layer.vercel.app/)
-
 
 ### Sections
 
